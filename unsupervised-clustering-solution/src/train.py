@@ -8,7 +8,7 @@ import joblib
 
 try:
     df = load_data()
-    kmodel = KMeans(n_clusters=5, init='k-means++', n_init='auto', max_iter=10)
+    kmodel = KMeans(n_clusters=5, init='k-means++', n_init='auto', max_iter=200, random_state=123)
     kmodel.fit(df[['Age','Annual_Income','Spending_Score',]])
     joblib.dump(kmodel, "models/model.pkl")
 except Exception as e:
