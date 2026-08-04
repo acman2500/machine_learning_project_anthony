@@ -13,7 +13,19 @@ This repository contains four machine learning projects:
 -Streamlit
 -scikit-learn
 -pandas
--numpy
+-NumPy
+-Joblib
+
+# Structure
+Each project folder contains:
+
+-The original dataset
+-The original Jupyter Notebook used to develop the machine learning model
+Four Python files:
+-preprocessing.py – Loads and prepares the dataset.
+-train.py – Trains the machine learning model and saves it using Joblib.
+-predict.py – Loads the saved model and performs predictions.
+-streamlit_app.py – Provides the Streamlit web application interface.
 
 Navigate to the desired project folder and run:
 streamlit run streamlit_app.py
