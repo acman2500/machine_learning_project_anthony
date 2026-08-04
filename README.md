@@ -44,4 +44,4 @@ Four Python files:
 
 -streamlit_app.py – Provides the Streamlit web application interface.
 
-Navigate to the desired project folder and run: streamlit run streamlit_app.py
+In a command prompt terminal on VS code run: streamlit run path/streamlit_app.py
